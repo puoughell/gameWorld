@@ -1,0 +1,10 @@
+.DS_Store
+*.pdf
+*.blend1
+
+# Commercial references stay on disk. asset-register.csv records them.
+reference/lol_character/
+
+# Duplicate upstream bundle. The CC0 blend beside it stays tracked.
+third_party/**/*.zip*
+third_party/**/*.invalid
