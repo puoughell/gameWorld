@@ -1,0 +1,86 @@
+{
+  "id": "alice",
+  "name": "爱丽丝",
+  "current": "done",
+  "stages": {
+    "portrait_3view": {
+      "status": "confirmed",
+      "file": "assets/characters/settei/alice/portrait-3view.jpg",
+      "candidates": [
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-01.jpg",
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-02.jpg",
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-03.jpg",
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-04.jpg",
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-05.jpg",
+        "assets/characters/settei/alice/candidates/portrait_3view/portrait_3view-06.jpg"
+      ]
+    },
+    "fullbody": {
+      "status": "confirmed",
+      "file": "assets/characters/settei/alice/fullbody.jpg",
+      "candidates": [
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-01.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-02.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-03.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-04.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-05.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-06.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-07.jpg",
+        "assets/characters/settei/alice/candidates/fullbody/fullbody-08.jpg"
+      ]
+    },
+    "fullbody_3view": {
+      "status": "confirmed",
+      "file": "assets/characters/settei/alice/fullbody-3view.jpg",
+      "candidates": [
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-01.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-02.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-03.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-04.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-05.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-06.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-07.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-08.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-09.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-10.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-11.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-12.jpg",
+        "assets/characters/settei/alice/candidates/fullbody_3view/fullbody_3view-13.jpg"
+      ]
+    },
+    "seiza_3view": {
+      "status": "confirmed",
+      "file": "assets/characters/settei/alice/seiza-3view.jpg",
+      "candidates": [
+        "assets/characters/settei/alice/candidates/seiza_3view/seiza_3view-01.jpg",
+        "assets/characters/settei/alice/candidates/seiza_3view/seiza_3view-02.jpg",
+        "assets/characters/settei/alice/candidates/seiza_3view/seiza_3view-03.jpg"
+      ]
+    }
+  },
+  "appearance": {
+    "hair": "黑色中分长直发，额前与面颊两侧有碎发。背面发尾过肩，落到后背中段。",
+    "face": "浅肤，脸型偏圆，面颊有一点婴儿肥，鼻梁窄直，唇形偏满且有光泽，下颌线柔和。",
+    "eyes": "深棕近黑的大眼，双眼皮，眼下有卧蚕。",
+    "ears": "",
+    "marks": "",
+    "legs": "裸露皮肤与面部同为浅肤。白袜到膝盖下。",
+    "notes": "肖像为近景，可见白色纹理上衣，背景为黑。正座跪坐，正面双手并放在膝上。侧面可见棕色乐福鞋，足部为白袜。"
+  },
+  "costume": {
+    "notes": "正式全身三视图三面白袜都到膝盖下。棕色乐福鞋按校服标准模版。"
+  },
+  "body": {
+    "request": "身体类型选择/Users/puoughell/Project/GameWorld/assets/characters/template/body/body_fit.jpg",
+    "template": "assets/characters/template/body/body_fit.jpg"
+  },
+  "links": {
+    "materials": "https://app.notion.com/p/421cd19f75dc805b8e92e44c75797a78",
+    "portrait": "local-file:assets/characters/settei/alice/source-portrait.png",
+    "settei": "https://app.notion.com/p/425cd19f75dc817ab8e8cd06b7c7b84c"
+  },
+  "source": {
+    "portrait": "assets/characters/settei/alice/source-portrait.png"
+  },
+  "updated": "2026-12-04T17:18:39+00:00"
+}

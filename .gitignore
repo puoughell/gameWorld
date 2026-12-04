@@ -8,3 +8,6 @@ reference/lol_character/
 # Duplicate upstream bundle. The CC0 blend beside it stays tracked.
 third_party/**/*.zip*
 third_party/**/*.invalid
+
+# Local Comfy weights. Not canon.
+comfy/models/

@@ -19,7 +19,7 @@
 
 | id | 标题 | 父页 | 链接 | 负责 | 直接子页 |
 | --- | --- | --- | --- | --- | --- |
-| cast | 角色设定 | welfare | https://app.notion.com/p/412cd19f75dc8128a2e1ed232808575b | 仅参考，不是事实源。子页同样只作参考 | 人物链接见 `entities.md`，不在这里重复 |
+| cast | 角色设定 | welfare | https://app.notion.com/p/412cd19f75dc8128a2e1ed232808575b | 仅参考，不是事实源。子页同样只作参考 | 不登记。子页里的人不算大纲人物 |
 | settei | 角色设定稿 | 无 | https://app.notion.com/p/425cd19f75dc817ab8e8cd06b7c7b84c | 游戏内外观 | 已列：materials |
 | materials | 角色素材页 | settei | https://app.notion.com/p/421cd19f75dc805b8e92e44c75797a78 | 生成设定稿用的参考图 | 无子页 |
 | outline | 故事大纲 | 无 | https://app.notion.com/p/421cd19f75dc80178336fc879df68bb3 | 唯一剧情事实源：情节、章节、故事里的身份和关系。分阶段关系在页内「关系阶段」 | 章节见 `entities.md` |
