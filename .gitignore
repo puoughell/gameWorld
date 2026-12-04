@@ -11,3 +11,7 @@ third_party/**/*.invalid
 
 # Local Comfy weights. Not canon.
 comfy/models/
+
+# Stage candidates. Official settei files stay tracked.
+assets/characters/settei/*/candidates/
+assets/characters/template/body/_candidates/
